@@ -2,7 +2,38 @@
 
 ## Monday AM
 
-## Monday PM
+## Monday PM: Python 1 (Michael Torpey)
+
+### Green notes
+- generally well run and delivered
+- nice to see how the logic of it all comes through
+- entertaining and engaging lecture.
+- Good pace, very clear, entertaining.
+- nice lecturer, pretty engaging style
+- It was good
+- Interactive lecture, easy to follow
+- nicely explained
+- Very thorough! =] enjoyed it. especially graph plotting.
+- Good interactions. Very entertaining
+- Well delivered
+- Mostly well explained and at a good level
+- Enthusiastic & funny, Easy to follow
+
+### Pink notes
+- I would have liked to have link to resources where I can advance my knowledge.
+- Maybe a bit too much 'jumping' between topics
+- Felt a bit long
+- not much time to practise on a code
+- Glossary of all the commands we are using would be helpful
+- maybe a little <unclear>
+- More classic Dad-jokes please Michael.
+- Meanings of all commands in longer codes could be more fully explained
+- Maybe explain where it would be useful to use python over excel (i.e in context of making graphcs etc.)
+- I couldnt remember all the various commands eg numpy.plot.something -- is there a list of them somewhere?
+
+## Tuesday AM
+
+## Tuesday PM: Python 2 (Michael Torpey)
 
 # Room 2
 
