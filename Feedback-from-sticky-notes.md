@@ -25,7 +25,7 @@
 - Felt a bit long
 - not much time to practise on a code
 - Glossary of all the commands we are using would be helpful
-- maybe a little <unclear>
+- maybe a little <text unreadable>
 - More classic Dad-jokes please Michael.
 - Meanings of all commands in longer codes could be more fully explained
 - Maybe explain where it would be useful to use python over excel (i.e in context of making graphcs etc.)
