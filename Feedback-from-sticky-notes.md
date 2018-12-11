@@ -115,4 +115,19 @@
 - good help when we need
 
 ### Pink notes
-
+- Pace quite fast, which makes it hard to write and understand
+- I think it is necessary to give a general background before starting working on the bash  platform, otherwise it is very difficult to follow
+- Pace too fast overall but post-lunch it was so fast I didn't follow
+- Bad: last section was very fast and hard to follow; Explain why each element of the coding is needed
+- It is sometimes hard to copy doe at a fast speed and understand what you are writing; Spend more time explaining? I understand we don't have much time/it feels a rush
+- Lots of people saving the initial files in the wrong place caused trouble
+- It was hard to follow the Python half-hour session without any real interaction
+- The last Python thing in the terminal prompt was beyond me
+- Afternoon session was way to quick and following but not doing was very difficult
+- I still don't feel comfortable approaching Python without the use of the Jupyter notebook
+- Nothing bad to say
+- print(fence('name','*') original + wrapper
+- Rushed explanation past lunch
+- Sometimes a little bite too fast
+- Too fast at times 
+- Too fast
