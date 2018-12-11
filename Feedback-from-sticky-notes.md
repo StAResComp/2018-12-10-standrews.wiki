@@ -91,3 +91,28 @@
 
 ## Monday PM: UNIX Shell (Isla Barnard, Alexander Konovalov)
 
+## Tuesday AM: Python (Alexander Konovalov)
+
+### Green notes
+- good overview of what Python can do
+- very useful for data plotting and analysing
+- learning to define system was good, very useful
+- I now have a greater understanding of how I might apply Python to manipulate data
+- learning to write short lines of code was really rewarding
+- morning session was much better paced today - spending more time on explanations allowed me to learn more!
+- the morning session was more relaxed and seemed useful. I can use it for my work.
+- pace and design of morning session worked very well for developing understanding
+- feel more confident expressing what I studied.
+- good doing exercises independently to put into practice what we have learnt
+- exercise to do by ourselves with functions more useful to actually try by ourselves
+- the exercises from today were really interesting
+- exercises were good, if possible do more of these
+- I like the way in which Python can simplify analysis among a very wide number of data
+- good interactive problems before lunch
+- files handling and plotting 
+- like working through examples
+- helpers get you back on track quickly! :)
+- good help when we need
+
+### Pink notes
+
