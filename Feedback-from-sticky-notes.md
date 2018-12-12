@@ -25,7 +25,7 @@
 - Felt a bit long
 - not much time to practise on a code
 - Glossary of all the commands we are using would be helpful
-- maybe a little <text unclear>
+- maybe a little [text unclear]
 - More classic Dad-jokes please Michael.
 - Meanings of all commands in longer codes could be more fully explained
 - Maybe explain where it would be useful to use python over excel (i.e in context of making graphs etc.)
@@ -47,7 +47,7 @@
 - Up to write the fuction + code in phytom [sic]
 - Nice teachers
 - The functions (command?) on the white board was good to refer to.
-- Very nice, good teachers. Good <text unclear>, best advance workshop for the CRITICAT since at least 2015!
+- Very nice, good teachers. Good [text unclear], best advance workshop for the CRITICAT since at least 2015!
 - Good Appreciation of the possibities of writing scripts etc.
 - Excellent workshop. Esp. Michael <3
 
