@@ -1,6 +1,73 @@
 # Room 1
 
-## Monday AM
+## Monday AM: The Unix Shell (Paddy McCann)
+
+### Green Notes
+
+- 
+  - Generally good pace to follow
+  - Exercises useful
+- This was well explained
+- Instructions were easy to follow
+- Well paced delivery
+- 
+  - Nice introduction
+  - Nice idea with the green/red papers
+- Computers are great
+- Really satisfying when you manage to do something and can apply it 🙂 (I am bad at computers)
+- Enjoyed working along with explanations
+- 
+  - Well explained
+  - Game me back my memories on how to use prompt
+- Easy to follow
+- 
+  - Nice intro to Unix shell
+  - Everyone very knowledgeable
+- 
+  - Brushed up on my old Unix skills + learnt some new commands
+  - Like how you went through the usage in parallel
+- The explanation is well combined with the practical examples
+- Have exercises to test the skills learnt during the lecture
+- 
+  - Interesting once it got going
+  - Useful at the end
+  - Post its are fun
+- The lesson was well paced + delivered and was interesting to a complete beginner
+- I like Michael's notes on the white board - those were very helpful
+- 
+  - Very well explained.
+  - Good ratio of demonstrators to students
+- 
+  - Interesting
+  - Maybe useful
+
+### Pink Notes
+
+- The practical applications weren't very clear
+- Too slow at start, little bit rushed at end
+- Sometimes the purpose of commands wasn't fully explained
+- A glossary in front of us with all the commands would be useful
+- I didn't really know what the code bit meant
+- List of terms and definitions would be helpful
+- Switching between windows distracting
+- If you fell behind it was easy to get lost
+- 
+  - A bit fast paced
+  - Hard to relate what the commands meant
+- 
+  - Too many information for only one morning
+  - Not enough time to familiarise with all the commands
+- Tell people to shut-up + listen!
+- Moving from nano too quickly meant I couldn't type all the content (keep on screen somehow)
+- Took me a sec to understand words like "argument" and other technical stuff
+- 
+  - Too slow at start
+  - Too fast at end
+- We need more biscuits
+- A bit too much info after break. Would rather have done less but with more time to digest it
+- Exercise web page was a little confusing to follow during lecture
+- It was easy to fall behind if we got stuck and miss explanations of what symbols/commands do. This could be helped if the handout was a little more complete e.g. explain head, tail, $ etc.
+- Thank you. I thought it went a little fast at times but mostly I could follow OK with the aid of the helpers
 
 ## Monday PM: Python 1 (Michael Torpey)
 
