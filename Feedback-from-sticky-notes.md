@@ -81,7 +81,7 @@
 - going through basics and making sure everyone is up to speed with what was going on
 - got an appreciation of how to program and learned some terminology
 - learning how to process data quickly
-- learning the concept of 'strings' <unclear>
+- learning the concept of 'strings' [unclear]
 - far greater understand of Python language
 - loops and arrays
 - for loops
@@ -89,7 +89,7 @@
 - slicing
 - plot, loop commands => very useful
 - plot graphs of big databases 
-- arranging figures in efficient way <unclear>
+- arranging figures in efficient way [unclear]
 - liked plotting graphs
 - graphs
 - graphs
