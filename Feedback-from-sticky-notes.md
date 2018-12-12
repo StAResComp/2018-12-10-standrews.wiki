@@ -25,15 +25,46 @@
 - Felt a bit long
 - not much time to practise on a code
 - Glossary of all the commands we are using would be helpful
-- maybe a little <text unreadable>
+- maybe a little <text unclear>
 - More classic Dad-jokes please Michael.
 - Meanings of all commands in longer codes could be more fully explained
 - Maybe explain where it would be useful to use python over excel (i.e in context of making graphs etc.)
-- I couldnt remember all the various commands eg numpy.plot.something -- is there a list of them somewhere?
+- I couldnt remember all the various commands eg numpy.plot.something - is there a list of them somewhere?
 
 ## Tuesday AM
 
 ## Tuesday PM: Python 2 (Michael Torpey)
+
+### Green notes
+- Fun afternoon!  Useful to see how to transfer script out of jupyter!
+- Very interesting. Thanks!
+- Graphs - awesome!
+- Thank you Michael, your lesson was very clear & interactive. I enjoyed it.
+- Nice to see everything we learned coming together - I enjoyed making our own functions
+- all good!
+- Learning about python with an example was very useful
+- Great lecture, great enthusiasm, great patience. I learned a lot. Thank you!
+- Up to write the fuction + code in phytom [sic]
+- Nice teachers
+- The functions (command?) on the white board was good to refer to.
+- Very nice, good teachers. Good <text unclear>, best advance workshop for the CRITICAT since at least 2015!
+- Good Appreciation of the possibities of writing scripts etc.
+- Excellent workshop. Esp. Michael <3
+
+### Pink notes
+- Slow paced if you are familiar with Python
+- Not always easy to understand what to do in the examples
+- Vegan lunch wasn't very good.
+- We had some errors trying to run our final python script using Git Bash but there wasn't much time to fix them.
+- not very much. Thanks
+- Example with mean avg function... missed the math
+- maybe asking us to write a function was too difficult?
+- More info on further stuff we can find to learn more but tbh I have nothing negative to say - it was really great :)
+- might be good to alternate on day 2, eg
+  * day 1 unix AM + python PM
+  * day 2 python AM + unix PM
+  just coz people + laptops flagging by end of day and seems a shame for python to miss out on full attention both days
+- Having a session on how to plot nice graphs would have been useful!
 
 # Room 2
 
