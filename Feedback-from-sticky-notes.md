@@ -97,8 +97,46 @@
 - Meanings of all commands in longer codes could be more fully explained
 - Maybe explain where it would be useful to use python over excel (i.e in context of making graphs etc.)
 - I couldnt remember all the various commands eg numpy.plot.something - is there a list of them somewhere?
+## Tuesday AM: Version Control with Git (Paddy McCann)
 
-## Tuesday AM
+### Green Notes
+
+- Well presented
+- Useful
+- 
+  - Commands used clear to follow
+  - Good pacing
+- Work in collaboration
+- The collaboration exercise was fun and interesting
+- It was great! Thank you.
+- Was well explained and easy to follow.
+- All very interesting. Thanks.
+- Really useful general introduction to git.
+- Exercises and collaboration tasks
+- The demonstrations were very helpful
+- 
+  - Useful
+  - Good practice in the stuff
+- I liked the analogies used like 'git add' being getting people together for a photo and 'commit' being like the snapshot, more like this would be great!
+- 
+  - Really fun, I learned loads
+  - Great session
+- Good basics, covers the reasons why I should use this in the future
+- Interactive/collaboration was good
+
+### Pink Notes
+
+- Too slow. Maybe consider classes at differing levels.
+- Application of version control/collaboration could be explained more
+- The beginning was a bit slow
+- Nothing really. Thank you.
+- I was confused about the general point of doing it at the beginning
+- A general introduction of what git would be useful for [presumably meaning that they felt this was missing? - PM]
+- Maybe a workshop style would have been better than a presentation
+- 
+  - Too long
+  - Not enough of a break
+  - Confusing towards the end
 
 ## Tuesday PM: Python 2 (Michael Torpey)
 
