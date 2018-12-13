@@ -267,3 +267,48 @@
 - Sometimes a little bite too fast
 - Too fast at times 
 - Too fast
+
+## Tuesday PM: Version Control with Git (Paddy McCann)
+
+### Green Notes
+
+- Good pace
+- Followed afternoon session well and was able to make the bio entry (unfortunately wifi problems restricted me from completing rest of lesson)
+- Good, clear to follow content
+- 
+  - Good pacing
+  - Clear instructions
+- Quite interactive workshop
+- Good overview of what can be done in Git
+- Generating conflicts in the code was a very good way of getting an understanding of how the code actually works/how to work with it
+- 
+  - Conflict 😉
+  - Tone & pace very easy to follow, very easy to understand
+- Had good fun with conflict section
+- Again like trying ourselves with exercises to get the hang of it
+- Good:
+  - Delivery of lesson was good - good pace
+  - More interesting in applications i.e. modifying other people's files etc.
+- Went at a nice pace, was easy to follow & explained all steps
+- Most interesting part
+  - Very well delivered, clear explanations
+- Very helpful people running the workshop
+- GitHub is very good for track change in our files
+- Fully aware of advantages & would attempt to use GitHub to collaborate
+- Not too fast this afternoon + good help
+
+### Pink Notes
+
+- Pace of the workshop could be improved + collaboration part was confusing
+- The links to the online learning source could be better emphasised, didn't know where to find it
+- At some points can get confusing and easy to get lost
+- A bit slow in places
+- Session went really well, it was only disappointing we didn't have more time
+- Can't think of anything bad this session
+- Not sure what the use of writing in GitHub is. Are you really going to write a paper in it?
+- Hard to put it in context related to chemistry data
+- Bad: uses? Google docs can do just the same etc.
+- Other applications?
+- Creation and importing of multiple files irritating
+- Explain better how the shared directory works during the making changes process at the same time
+- Too long towards the end
