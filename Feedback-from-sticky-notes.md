@@ -173,7 +173,7 @@
 
 # Room 2
 
-## Monday AM: Python (Alexander Konovalov)
+## Monday AM: Python (Olexandr Konovalov)
 
 ### Green notes
 - useful to learn how to use Python
@@ -225,9 +225,9 @@
 - nothing
 - /
 
-## Monday PM: UNIX Shell (Isla Barnard, Alexander Konovalov)
+## Monday PM: UNIX Shell (Isla Barnard, Olexandr Konovalov)
 
-## Tuesday AM: Python (Alexander Konovalov)
+## Tuesday AM: Python (Olexandr Konovalov)
 
 ### Green notes
 - good overview of what Python can do
